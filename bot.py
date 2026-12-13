@@ -58,4 +58,4 @@ async def morra(ctx, membro: discord.Member = None):
     embed.set_image(url=gif)
     await ctx.send(embed=embed)
 
-bot.run("MTU4MTU0NzUzOTgzNDg2Nzc5NA.GtPIFl.zhbb985T2tx8H4f79BZLC_LJ3jrMC8VPIGblG0")
+bot.run("MTU4MTU0NzUzOTgzNDg2Nzc5NA.Giwuny.iNMkDiCWlv7oF-EeeacKme52Vrms6oDgKg0c8g")
